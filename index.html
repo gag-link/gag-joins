@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Joining Roblox...</title>
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const placeId = params.get("placeId");
+        const jobId = params.get("gameInstanceId");
+        if (placeId && jobId) {
+            window.location.href = `roblox://experiences/start?placeId=${placeId}&gameInstanceId=${jobId}`;
+        } else {
+            document.write("Missing parameters.");
+        }
+    </script>
+</head>
+<body>
+    <p>Opening Roblox, please wait...</p>
+</body>
+</html>
